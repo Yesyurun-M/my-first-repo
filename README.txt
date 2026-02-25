@@ -1,1 +1,2 @@
-5352500032 Yesyurun Basa Ruben M
+535250032 Yesyurun Basa Ruben M
+Universitas Tarumanagara
