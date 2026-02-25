@@ -1,9 +1,1 @@
-inin ada lah contoh
-nndlsmaur
-ajvrfksmfnanoroenco
-jlaijernrjnrjtnjrti
-aobvjrj
-ibfjf
-Rhikabdianv
-hikaefj
-kjakjv
+5352500032 Yesyurun Basa Ruben M
